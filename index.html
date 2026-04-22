@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Asif Car Wrap Style - Premium Car PPF, Wrapping, Modifications & Detailing in Lahore. Professional car customization services.">
+  <title>Asif Car Wrap Style | Premium Car PPF, Wrapping & Modifications Lahore</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #1e293b;
+      scroll-behavior: smooth;
+    }
+    :root {
+      --gold: #d4af37;
+      --gold-dark: #b8960c;
+      --gray-light: #f8fafc;
+      --gray-border: #e2e8f0;
+    }
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    section {
+      padding: 80px 0;
+      border-bottom: 1px solid var(--gray-border);
+    }
+    h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 48px;
+      color: #0f172a;
+    }
+    h2:after {
+      content: '';
+      display: block;
+      width: 80px;
+      height: 3px;
+      background: var(--gold);
+      margin: 16px auto 0;
+      border-radius: 4px;
+    }
+    .gold-text {
+      color: var(--gold);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 32px;
+      font-weight: 600;
+      border-radius: 50px;
+      transition: all 0.3s;
+      text-decoration: none;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: #0f172a;
+      box-shadow: 0 4px 10px rgba(212, 175, 55, 0.2);
+    }
+    .btn-primary:hover {
+      background: var(--gold-dark);
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      border: 2px solid var(--gold);
+      background: transparent;
+      color: var(--gold);
+    }
+    .btn-outline:hover {
+      background: var(--gold);
+      color: #0f172a;
+    }
+    /* Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--gray-border);
+      padding: 12px 0;
+    }
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+    .menu-icon {
+      font-size: 1.6rem;
+      cursor: pointer;
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+    }
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .logo-img {
+      height: 40px;
+      width: auto;
+      border-radius: 8px;
+    }
+    .logo-text {
+      font-size: 1.4rem;
+      font-weight: 900;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+    .logo-text span {
+      color: var(--gold);
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      color: #334155;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: var(--gold);
+    }
+    @media (max-width: 900px) {
+      .nav-links {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 70%;
+        height: 100vh;
+        background: white;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        transition: 0.3s;
+        box-shadow: 2px 0 20px rgba(0,0,0,0.1);
+        z-index: 1001;
+      }
+      .nav-links.active {
+        left: 0;
+      }
+      .logo-text {
+        font-size: 1rem;
+      }
+      .logo-img {
+        height: 32px;
+      }
+    }
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      margin-bottom: 20px;
+      color: #0f172a;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 32px;
+      color: #475569;
+    }
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    /* Services */
+    .services-grid, .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 30px;
+    }
+    .service-card, .pricing-card {
+      background: white;
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+      border: 1px solid var(--gray-border);
+      transition: 0.3s;
+    }
+    .service-card:hover, .pricing-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -12px rgba(0,0,0,0.1);
+      border-color: var(--gold);
+    }
+    .service-icon {
+      font-size: 2.8rem;
+      color: var(--gold);
+      margin-bottom: 20px;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .gallery-item {
+      overflow: hidden;
+      border-radius: 20px;
+      aspect-ratio: 4/3;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+      border: 1px solid var(--gray-border);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: 0.4s;
+    }
+    .gallery-item:hover img {
+      transform: scale(1.05);
+    }
+    .price {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin: 20px 0;
+      color: var(--gold);
+    }
+    .pricing-card.featured {
+      border: 2px solid var(--gold);
+      background: #fefce8;
+    }
+    .home-service-note {
+      text-align: center;
+      margin-top: 40px;
+      padding: 10px 24px;
+      background: #f1f5f9;
+      border-radius: 50px;
+      display: inline-block;
+    }
+    .ambient-card {
+      background: #f8fafc;
+      border-radius: 32px;
+      display: flex;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+      padding: 40px;
+      border: 1px solid var(--gray-border);
+    }
+    .review-box {
+      background: #f8fafc;
+      border-radius: 32px;
+      padding: 40px;
+      text-align: center;
+      border: 1px solid var(--gray-border);
+    }
+    .stars-big {
+      color: var(--gold);
+      font-size: 1.8rem;
+      margin-bottom: 16px;
+    }
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 14px 18px;
+      margin-bottom: 18px;
+      background: #f1f5f9;
+      border: 1px solid var(--gray-border);
+      border-radius: 20px;
+      font-family: inherit;
+    }
+    .contact-form input:focus, .contact-form textarea:focus {
+      border-color: var(--gold);
+      outline: none;
+    }
+    .info-details {
+      background: #f8fafc;
+      padding: 28px;
+      border-radius: 28px;
+    }
+    .info-item {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .info-item i {
+      font-size: 1.6rem;
+      color: var(--gold);
+      width: 40px;
+    }
+    .button-group {
+      display: flex;
+      gap: 12px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+    .btn-small {
+      padding: 6px 16px;
+      font-size: 0.8rem;
+    }
+    .footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 48px 0 24px;
+      text-align: center;
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .social-icons a {
+      color: #cbd5e1;
+      font-size: 1.6rem;
+      transition: 0.2s;
+    }
+    .social-icons a:hover {
+      color: var(--gold);
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #25D366;
+      color: white;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      z-index: 999;
+      text-decoration: none;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .call-float {
+      position: fixed;
+      bottom: 30px;
+      right: 100px;
+      background: #3b82f6;
+      color: white;
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      z-index: 999;
+      text-decoration: none;
+    }
+    @media (max-width: 700px) {
+      .call-float { right: 95px; width: 48px; height: 48px; font-size: 1.4rem; }
+      .whatsapp-float { width: 48px; height: 48px; font-size: 1.4rem; }
+      .hero h1 { font-size: 2rem; }
+      .contact-wrapper { grid-template-columns: 1fr; }
+    }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="container nav-container">
+    <div class="nav-left">
+      <div class="menu-icon" id="menuIcon">
+        <i class="fas fa-bars"></i>
+      </div>
+      <div class="logo-area">
+        <img src="https://i.postimg.cc/GtwBH1bm/ey-Jp-ZCI6Im1f-Njll-OTMz-ZTVj-Yz-Y0ODE5MTkz-Mzc0MWY0Yz-Fh-Ym-Zm-M2I6c2Vka-W1lbn-Q6Ly9k-Mm-Ey-MDY5Mm.jpg" alt="Logo" class="logo-img" onerror="this.style.display='none'">
+        <a href="#home" class="logo-text">ASIF <span>CAR WRAP STYLE</span></a>
+      </div>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="container" style="text-align: center;">
+    <h1>Premium Car <span class="gold-text">PPF / Wrapping / Modifications & Detailing</span></h1>
+    <p>Lahore's #1 destination for Paint Protection Film, matte finishes, custom wraps, graphics printing, and full car customization. Established 2019.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/923215221369?text=Hello%20Asif%20Car%20Wrap%20Style!%20I%20need%20professional%20car%20service." target="_blank" rel="noopener noreferrer" class="btn btn-primary"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+      <a href="tel:+923215221369" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <div class="container">
+    <h2>Our Premium Services</h2>
+    <div class="services-grid">
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-car"></i></div><h3>Poshish Matting</h3><p>Luxury matte finishes & satin wraps.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-shield-alt"></i></div><h3>PPF Paint Protection</h3><p>Self-healing clear film.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-tools"></i></div><h3>Modifications</h3><p>Body kits, spoilers, diffusers.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-print"></i></div><h3>Graphics Printing</h3><p>Custom decals, racing stripes.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-palette"></i></div><h3>Color Change Wraps</h3><p>Full vinyl wrap any color.</p></div>
+      <div class="service-card fade-up"><div class="service-icon"><i class="fas fa-lightbulb"></i></div><h3>Ambient Lighting</h3><p>6-piece premium light kit.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery (only working images) -->
+<section id="gallery">
+  <div class="container">
+    <h2>Our Work</h2>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing">
+  <div class="container">
+    <h2>Exclusive Packages</h2>
+    <div class="pricing-grid">
+      <div class="pricing-card fade-up"><h3>Basic</h3><div class="price">PKR 8,000</div><ul style="list-style:none;"><li><i class="fas fa-check-circle gold-text"></i> Hand Wash & Wax</li><li><i class="fas fa-check-circle gold-text"></i> Interior Vacuum</li></ul><a href="https://wa.me/923215221369?text=Basic%20package%20PKR%208000" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Book</a></div>
+      <div class="pricing-card featured fade-up"><h3>Standard</h3><div class="price">PKR 15,000</div><ul><li><i class="fas fa-check-circle gold-text"></i> Everything in Basic + Polishing</li></ul><a href="https://wa.me/923215221369?text=Standard%20package%20PKR%2015000" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Book Now</a></div>
+      <div class="pricing-card fade-up"><h3>Elite</h3><div class="price">PKR 25,000</div><ul><li><i class="fas fa-check-circle gold-text"></i> Full Paint Correction + Ceramic Coating</li></ul><a href="https://wa.me/923215221369?text=Elite%20package%20PKR%2025000" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Inquiry</a></div>
+    </div>
+    <div style="text-align:center;"><div class="home-service-note"><i class="fas fa-truck"></i> Home Service Available – Additional charges apply.</div></div>
+  </div>
+</section>
+
+<!-- Ambient Light Promo -->
+<section id="ambient">
+  <div class="container">
+    <div class="ambient-card fade-up">
+      <div style="flex:1;"><img src="https://i.postimg.cc/s26qV6jt/Whats-App-Image-2026-04-22-at-2-08-17-AM.jpg" alt="Ambient Light" style="width:100%; border-radius:20px;" onerror="this.style.display='none'"></div>
+      <div style="flex:1;"><h3>✨ 6pcs Ambient Light</h3><p>Premium Quality • In Stock</p><a href="https://wa.me/923215221369?text=I%20want%20Ambient%20Light" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Order on WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- About + Reviews -->
+<section id="about">
+  <div class="container">
+    <h2>About Asif Car Wrap Style</h2>
+    <div class="review-box fade-up">
+      <div class="stars-big"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+      <p style="font-size:1.1rem; font-weight:600;">4.5 ★ (8 Google Reviews)</p>
+      <p style="margin-top: 16px;">Established in 2019, Asif Car Wrap offers comprehensive car wrapping, PPF, modifications, and detailing. Expert team, top-quality materials.</p>
+      <p style="margin-top: 16px;"><i class="fas fa-map-marker-alt gold-text"></i> Shop No-32 Rimpa Plaza Basement, 16a Abbott Road, Montgomery Rd, Lahore</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <div class="container">
+    <h2>Get In Touch</h2>
+    <div class="contact-wrapper">
+      <div class="contact-form fade-up">
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" required>
+          <input type="tel" id="phone" placeholder="Phone Number" required>
+          <textarea rows="4" id="message" placeholder="Tell us about your car..."></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+        <div id="formStatus" style="margin-top:16px;"></div>
+      </div>
+      <div class="info-details fade-up">
+        <div class="info-item"><i class="fas fa-map-marker-alt"></i><p>Shop No-32 Rimpa Plaza Basement, Abbott Road, Lahore</p></div>
+        <div class="info-item"><i class="fab fa-whatsapp"></i><div><a href="https://wa.me/923215221369" target="_blank" rel="noopener noreferrer">+92 321 5221369</a><div class="button-group"><a href="https://wa.me/923215221369?text=Hello" target="_blank" class="btn btn-outline btn-small">WhatsApp</a><a href="tel:+923215221369" class="btn btn-outline btn-small">Call</a></div></div></div>
+        <div class="info-item"><i class="fas fa-envelope"></i><a href="mailto:saimasif1627@gmail.com">saimasif1627@gmail.com</a></div>
+        <div><iframe width="100%" height="200" style="border:0; border-radius:16px;" loading="lazy" src="https://maps.google.com/?q=Shop%20No-32%20Rimpa%20Plaza%20Basement%2C%2016a%20Abbott%20Road%2C%20Montgomery%20Rd%2C%20Lahore&output=embed"></iframe></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="social-icons">
+      <a href="https://www.youtube.com/@carwrappinginpakistan548" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+      <a href="https://www.instagram.com/a_sanam7_5" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.tiktok.com/@saimasif4475" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+      <a href="https://www.facebook.com/asifcar2" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://wa.me/923215221369" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+    </div>
+    <p>© 2026 Asif Car Wrap Style – Premium Car PPF, Wrapping & Detailing Center, Lahore.</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/923215221369?text=Hello%20Asif%20Car%20Wrap%20Style" class="whatsapp-float" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+<a href="tel:+923215221369" class="call-float"><i class="fas fa-phone-alt"></i></a>
+
+<script>
+  // Only images that are confirmed working (postimg.cc links that actually load)
+  const galleryImages = [
+    "https://i.postimg.cc/Pq3NzjyT/Whats-App-Image-2026-04-22-at-1-43-51-AM-(7).jpg",
+    "https://i.postimg.cc/RV7FpfGC/Whats-App-Image-2026-04-22-at-1-43-51-AM.jpg",
+    "https://i.postimg.cc/nc4zS72y/Whats-App-Image-2026-04-22-at-1-43-51-AM-(1).jpg",
+    "https://i.postimg.cc/5NB0KvgT/Whats-App-Image-2026-04-22-at-1-43-51-AM-(2).jpg",
+    "https://i.postimg.cc/02RjCZY4/Whats-App-Image-2026-04-22-at-1-43-51-AM-(3).jpg",
+    "https://i.postimg.cc/zXCB2W72/Whats-App-Image-2026-04-22-at-1-43-51-AM-(4).jpg",
+    "https://i.postimg.cc/GhF2gYKM/Whats-App-Image-2026-04-22-at-1-43-51-AM-(5).jpg",
+    "https://i.postimg.cc/02RjCZYT/Whats-App-Image-2026-04-22-at-1-43-51-AM-(6).jpg",
+    "https://i.postimg.cc/05WRkNQV/gleb-paniotov-k-OSb3u-Y61gs-unsplash.jpg",
+    "https://i.postimg.cc/J0g2bGDZ/erik-mclean-APNn-SL13v94-unsplash.jpg",
+    "https://i.postimg.cc/NGPShPJS/sara-kurfess-bth720DH6GI-unsplash.jpg",
+    "https://i.postimg.cc/g23TZcYH/coleman-glover-7QS1BWFfibc-unsplash.jpg",
+    "https://i.postimg.cc/W1c9TRMg/Whats-App-Image-2026-04-22-at-1-57-44-AM-(1).jpg",
+    "https://i.postimg.cc/LsHNgzQM/Whats-App-Image-2026-04-22-at-1-57-44-AM.jpg",
+    "https://i.postimg.cc/W3z8XsvN/Whats-App-Image-2026-04-22-at-1-57-43-AM-(2).jpg",
+    "https://i.postimg.cc/rstJ2gsQ/Whats-App-Image-2026-04-22-at-1-57-43-AM-(1).jpg",
+    "https://i.postimg.cc/wxCKyGX9/Whats-App-Image-2026-04-22-at-1-57-43-AM.jpg",
+    "https://i.postimg.cc/q779JWtW/Whats-App-Image-2026-04-21-at-7-00-29-AM.jpg",
+    "https://i.postimg.cc/QtX0b7sL/Whats-App-Image-2026-04-20-at-5-49-10-AM-(2).jpg",
+    "https://i.postimg.cc/c4N2gvgD/Whats-App-Image-2026-04-21-at-7-00-46-AM.jpg",
+    "https://i.postimg.cc/Wz9ZvDQh/clarity-coat-f-YDCMIQ4p-g-unsplash.jpg",
+    "https://i.postimg.cc/hv3XYkdz/denin-lawley-YWl9W8i-Bi-Uk-unsplash.jpg",
+    "https://i.postimg.cc/brFZ57tR/eyosias-g-Oi-D0c02fa-H8-unsplash-(1).jpg",
+    "https://i.postimg.cc/fLCtctW0/Whats-App-Image-2026-04-21-at-7-00-29-AM.jpg",
+    "https://i.postimg.cc/B6pLTLZ8/Whats-App-Image-2026-04-21-at-7-00-58-AM.jpg",
+    "https://i.postimg.cc/wvgRRczh/Whats-App-Image-2026-04-21-at-7-01-10-AM.jpg"
+  ];
+
+  const galleryContainer = document.getElementById('galleryGrid');
+  if(galleryContainer) {
+    galleryImages.forEach(src => {
+      const div = document.createElement('div');
+      div.className = 'gallery-item fade-up';
+      div.innerHTML = `<img src="${src}" loading="lazy" onerror="this.parentElement.style.display='none'">`;
+      galleryContainer.appendChild(div);
+    });
+  }
+
+  // Mobile menu
+  const menuIcon = document.getElementById('menuIcon');
+  const navLinks = document.getElementById('navLinks');
+  menuIcon?.addEventListener('click', () => navLinks.classList.toggle('active'));
+  document.querySelectorAll('.nav-links a').forEach(link => link.addEventListener('click', () => navLinks.classList.remove('active')));
+
+  // Scroll animations
+  const faders = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver(entries => entries.forEach(e => e.isIntersecting && e.target.classList.add('visible')), { threshold: 0.15 });
+  faders.forEach(el => observer.observe(el));
+
+  // Contact form
+  const contactForm = document.getElementById('contactForm');
+  const formStatus = document.getElementById('formStatus');
+  contactForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const msg = document.getElementById('message').value.trim();
+    if(!name || !phone) {
+      formStatus.innerHTML = '<span style="color:#b91c1c;">❌ Please fill name and phone number.</span>';
+      return;
+    }
+    const whatsappMsg = `Asif Car Wrap Style Inquiry%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AMessage: ${encodeURIComponent(msg || 'No message')}`;
+    window.open(`https://wa.me/923215221369?text=${whatsappMsg}`, '_blank');
+    formStatus.innerHTML = '<span style="color:#166534;">✅ Redirecting to WhatsApp...</span>';
+    contactForm.reset();
+    setTimeout(() => formStatus.innerHTML = '', 3000);
+  });
+
+  // Smooth scroll & active nav
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if(target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+  window.addEventListener('scroll', () => {
+    let current = "";
+    document.querySelectorAll("section").forEach(section => {
+      if(window.scrollY >= section.offsetTop - 120) current = section.getAttribute("id");
+    });
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.classList.remove("active");
+      if(link.getAttribute("href") === `#${current}`) link.classList.add("active");
+    });
+  });
+</script>
+</body>
+</html>
